@@ -1,0 +1,33 @@
+notepad .gitignore
+```
+
+**Step 2: Add these lines** (copy and paste into notepad):
+```
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# Data files (uncomment if you have large datasets)
+# *.csv
+# *.xlsx
+# *.zip
+# data/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
